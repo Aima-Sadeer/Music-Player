@@ -77,7 +77,7 @@ This project was developed as part of my **Frontend Development Internship at Co
 
 The project helped me gain practical experience in building interactive web applications using HTML, CSS, and JavaScript.
 
-## 👩 Developed By
+## Developed By
 
 **Aima Sadeer**
 
